@@ -9,6 +9,10 @@
     ],
     "implementingPaths": [
       {
+        "path": "qualification/n3/",
+        "source": "spec-edge"
+      },
+      {
         "path": "standards/spec/findings-register.md",
         "source": "spec-edge"
       },
@@ -27,7 +31,11 @@
     ],
     "resolvedUnits": [
       {
-        "locations": [],
+        "locations": [
+          {
+            "file": "qualification/n3/"
+          }
+        ],
         "ownership": true,
         "sourceField": "establishes",
         "unit": {
@@ -157,5 +165,5 @@
     "specStatus": "draft"
   },
   "schemaVersion": "1.1.0",
-  "shardHash": "c03a34f7c56452b2e8d3f5eb365023bd2b94a716a50e6611e24d72a7e836fc0b"
+  "shardHash": "0684c46f43fb3dfce709ed72fe90a8cca4802bf189d74fe60902b94e57d7b4b6"
 }
