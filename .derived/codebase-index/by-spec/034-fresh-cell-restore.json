@@ -20,6 +20,10 @@
         "source": "spec-edge"
       },
       {
+        "path": "hiqlite/src/dashboard/query.rs",
+        "source": "spec-edge"
+      },
+      {
         "path": "hiqlite/src/network/",
         "source": "spec-edge"
       },
@@ -83,6 +87,19 @@
         "unit": {
           "kind": "file",
           "path": "hiqlite/src/backup.rs"
+        }
+      },
+      {
+        "locations": [
+          {
+            "file": "hiqlite/src/dashboard/query.rs"
+          }
+        ],
+        "ownership": true,
+        "sourceField": "extends",
+        "unit": {
+          "kind": "file",
+          "path": "hiqlite/src/dashboard/query.rs"
         }
       },
       {
@@ -155,5 +172,5 @@
     "specStatus": "draft"
   },
   "schemaVersion": "1.1.0",
-  "shardHash": "95751d1a8cee40d0145101382a542003f8c78cbc194e3776e36bec864eeca27d"
+  "shardHash": "2a78fc33046ae51ab8e798849f11470dd4977c317597fbe0670679040a2fac35"
 }
