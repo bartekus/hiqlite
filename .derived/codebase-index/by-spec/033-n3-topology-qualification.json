@@ -41,6 +41,10 @@
         "source": "spec-edge"
       },
       {
+        "path": "hiqlite/src/server/config.rs",
+        "source": "spec-edge"
+      },
+      {
         "path": "hiqlite/src/start.rs",
         "source": "spec-edge"
       },
@@ -217,6 +221,19 @@
       {
         "locations": [
           {
+            "file": "hiqlite/src/server/config.rs"
+          }
+        ],
+        "ownership": true,
+        "sourceField": "extends",
+        "unit": {
+          "kind": "file",
+          "path": "hiqlite/src/server/config.rs"
+        }
+      },
+      {
+        "locations": [
+          {
             "file": "hiqlite/src/start.rs"
           }
         ],
@@ -310,5 +327,5 @@
     "specStatus": "draft"
   },
   "schemaVersion": "1.1.0",
-  "shardHash": "61890eeda70f02e5364341783e5c0cc164404f96478e45f43a0d2fae4f14a74d"
+  "shardHash": "e161a41bc11ee361204c8b8ccd40ad45bb012f65e0ad7bd65e49914f90686c27"
 }
