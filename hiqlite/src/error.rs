@@ -118,9 +118,23 @@ pub enum Error {
     WebSocket(String),
 }
 
+/// The prefix that marks an unconfirmed shutdown; see [`Error::is_shutdown_unconfirmed`].
+pub(crate) const SHUTDOWN_UNCONFIRMED: &str = "shutdown unconfirmed: ";
+
 impl Error {
     pub fn new<E: Into<Cow<'static, str>>>(error: E) -> Self {
         Self::Error(error.into())
+    }
+
+    /// `true` for the error `Client::shutdown` and `ShutdownHandle::wait` return when their wait
+    /// ran out while the shutdown sequence was still running (`033` B-4).
+    ///
+    /// That outcome is neither a success nor a failure of the shutdown: the sequence goes on in
+    /// the background and nothing reports whether it completed. Every other shutdown error,
+    /// including a membership drain that timed out and therefore stopped nothing, is `false`.
+    /// Only `Ok(())` is a confirmed completion.
+    pub fn is_shutdown_unconfirmed(&self) -> bool {
+        matches!(self, Self::Timeout(msg) if msg.starts_with(SHUTDOWN_UNCONFIRMED))
     }
 
     /// Checks if the inner wrapped error is a `ForwardToLeader` error
