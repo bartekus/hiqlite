@@ -21,6 +21,10 @@
         "source": "spec-edge"
       },
       {
+        "path": "hiqlite/src/store/state_machine/sqlite/",
+        "source": "spec-edge"
+      },
+      {
         "path": "standards/spec/upstream-reconciliation.md",
         "source": "spec-edge"
       }
@@ -63,6 +67,19 @@
         "unit": {
           "kind": "directory",
           "path": "hiqlite/src/server/"
+        }
+      },
+      {
+        "locations": [
+          {
+            "file": "hiqlite/src/store/state_machine/sqlite/"
+          }
+        ],
+        "ownership": true,
+        "sourceField": "extends",
+        "unit": {
+          "kind": "directory",
+          "path": "hiqlite/src/store/state_machine/sqlite/"
         }
       },
       {
@@ -122,5 +139,5 @@
     "specStatus": "draft"
   },
   "schemaVersion": "1.1.0",
-  "shardHash": "448b30268c60d0da11d362ddfe19751c0a07bef2c72e910eb820b99561c81704"
+  "shardHash": "c42fcf74c317e756a250c52575466e44811a5a884f7bf10230624b64228e4077"
 }
