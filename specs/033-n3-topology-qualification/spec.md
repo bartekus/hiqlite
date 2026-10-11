@@ -280,6 +280,9 @@ and exploratory runs do not decide proposal D-2, D-3 or D-4, pass the required
 20-run counts, authorize merging the lane-B reland, or establish N=3 support.
 The local S3-compatible N=1 probe under `qualification/n3/` uses separate
 release-build processes; it is distinct from A-12 and real-provider acceptance.
+The [local-probe report](../../qualification/n3/evidence/2026-10-10-local-probes.md)
+records five positive A-10 probes, the forced-exit negative control, the five
+S3 phases, binary hashes, validation results and remaining gates.
 
 **Initial assessment (2026-09-23).** The proposal and the six findings
 were read from source at `72e09a6`, with the pinned `spec-spine` revision

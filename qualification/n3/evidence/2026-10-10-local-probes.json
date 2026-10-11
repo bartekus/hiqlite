@@ -253,5 +253,34 @@
     "No Linux, Kubernetes, TLS, real S3 provider, host-crash or power-loss acceptance.",
     "Pending proposal owner decisions are not adopted by these probes.",
     "No merge, publication, consumer pin change or N=3 support claim."
-  ]
+  ],
+  "validation": {
+    "full_suite": {
+      "result": "passed",
+      "rust_tests_passed": 270,
+      "ordinary_cluster_suite": "passed",
+      "real_s3_skipped": true,
+      "log": ".statecraft/state/evidence/046/library-tests.log",
+      "source_note": "Ran before the test-only snapshot fixture merge from PR64."
+    },
+    "harness_and_protocol_tests": {
+      "result": "passed",
+      "tests_passed": 14,
+      "log": ".statecraft/state/evidence/046/harness-tests-fixed.log"
+    },
+    "clippy": {
+      "harness_and_protocol": "passed",
+      "rahi_node_and_s3_probe": "passed",
+      "rauthy_node": "passed"
+    },
+    "format": "passed",
+    "spec_freshness": "passed",
+    "coupling": "passed",
+    "merged_snapshot_regression": {
+      "result": "passed",
+      "tests_passed": 1,
+      "source_head": "bebd0bdb",
+      "log": ".statecraft/state/evidence/046/merged-snapshot-regression.log"
+    }
+  }
 }

@@ -40,3 +40,15 @@ Formal acceptance still needs the proposal's owner decisions, the remaining
 scenarios, consecutive run counts, and the named Linux/Kubernetes and transport
 security stages. Real-provider S3 needs an approved target and credentials made
 available through that environment. No release or dependency pin changes here.
+
+Validation passed: 270 Rust tests and the ordinary cluster suite (real S3
+skipped), 12 harness and two protocol tests, clippy for the harness/protocol and
+both consumer node profiles, formatting, spec freshness and coupling. The full
+suite ran before the test-only snapshot fixture merge from PR #64. The focused
+snapshot-rejection regression passed again on the merged candidate.
+
+Remaining gates are explicit: a human marks PR #64 Ready for Review manually,
+then its AI review can run; this new branch needs local human review before a
+PR. Formal execution needs the proposal's D-2/D-3/D-4 decisions and the approved
+provider/environment details. The restore identity/export decisions and later
+transport-security decisions still govern their dependent implementation lanes.

@@ -161,11 +161,11 @@
     ],
     "risk": "high",
     "sectionDigests": {
-      "033-qualify-a-three-voter-topology-on-kubernetes-before-anyone-calls-it-supported": "e4cc7e38e4df7d55cf4465cbba169436d0e384d013ad91168cce751f5aab5c1a",
+      "033-qualify-a-three-voter-topology-on-kubernetes-before-anyone-calls-it-supported": "2aae9bf03b9bda1a9f2aa04be6d99a4f68c7d1ff7ed8d591da0dcd3e9ffeb665",
       "1-purpose": "31522ae0b3904df71329344d06f38194d84bc340e8f3c4c8cfa19e70a1695a31",
       "2-territory": "bcafc8cac0ec06f652ecc81b3c913c87b064e2eeda04b9aa5f6bd25300f733be",
       "3-behavior": "3e41226e9b76d7b593afdaa33055e51dc91bcd354b329c7776122e6eadafeab7",
-      "4-evidence-and-its-limits": "70a79849bad9f4c14b845578121f11bb43210bdcd102447465dd18f813aba97e",
+      "4-evidence-and-its-limits": "3ddfba656f0a0c8ac3d74fea8fd5687d19674ea641f2f6742fd086eec41f5771",
       "5-known-defects": "8634ba965127e4e69ad9b6bf40ecbf4c8e0694d63a04310f2a8070f75c780310",
       "6-resolved-decisions": "fafedf889c4c7bc0a199ab57e9d397e46b8517a1f2d3199b292f3d04ddecc5ba",
       "7-out-of-scope": "1c582d419150aa1c1b307cc8c484999c6efdc5d18e66f23413d4fa43f59dab53",
@@ -199,6 +199,6 @@
     "summary": "Proposes, for owner decision, how this fork would qualify a three-voter topology for the Statecraft cell on Kubernetes while N=1 stays supported and stays the Aicortex local profile. Owns the architecture and migration proposal, the reconciliation handoff to Rahi and the request to Rauthy's maintainer, records nine findings (F-118 to F-125 from source, and F-132, a barrier's limit, by a bounded probe), and specifies the hiqlite-side repairs, the real-node harness and the deterministic acceptance that stand between today and any claim of N=3 support. Records the owner's decision D-14: at N=3 the cell is two StatefulSets, one hiqlite node per pod, and the single-container composition stays the N=1 profile. It changes no code, supports nothing, and claims no consumer territory. Lane B (2026-09-23) implements B-3 and B-4 on a branch, each with a test observed failing without it; nothing of it is merged, released or run in a harness.\n",
     "title": "Qualify a three-voter topology on Kubernetes before anyone calls it supported"
   },
-  "shardHash": "1994e8ec40df0ca837f4b73f96ea50bda7382da284875e26c01cc37a6447ef56",
+  "shardHash": "057c4e57a834aa1b78a2991458946b220f12b305442da6bfad8ead6ae763de18",
   "specVersion": "1.8.0"
 }
