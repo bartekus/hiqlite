@@ -1,5 +1,8 @@
 {
   "mapping": {
+    "amends": [
+      "026-backup-and-restore-integrity"
+    ],
     "dependsOn": [
       "000-hiqlite-ownership-bootstrap",
       "013-backup-retention-and-object-storage",
@@ -141,19 +144,6 @@
       {
         "locations": [
           {
-            "file": "hiqlite/src/backup.rs"
-          }
-        ],
-        "ownership": false,
-        "sourceField": "references",
-        "unit": {
-          "kind": "file",
-          "path": "hiqlite/src/backup.rs"
-        }
-      },
-      {
-        "locations": [
-          {
             "file": "hiqlite/src/init.rs"
           }
         ],
@@ -162,19 +152,6 @@
         "unit": {
           "kind": "file",
           "path": "hiqlite/src/init.rs"
-        }
-      },
-      {
-        "locations": [
-          {
-            "file": "hiqlite/src/start.rs"
-          }
-        ],
-        "ownership": false,
-        "sourceField": "references",
-        "unit": {
-          "kind": "file",
-          "path": "hiqlite/src/start.rs"
         }
       },
       {
@@ -195,5 +172,5 @@
     "specStatus": "draft"
   },
   "schemaVersion": "1.1.0",
-  "shardHash": "a598e064ffdedbdfff716e2d6bb34ee967dcc26ce62d64b77cd19507f2ffd1f7"
+  "shardHash": "39bd95e45ebdef5b21abc59090405cf68853798187dc188cf093b9770dab5b22"
 }

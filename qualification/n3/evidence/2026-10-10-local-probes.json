@@ -1,0 +1,257 @@
+{
+  "date": "2026-10-10",
+  "platform": "macos-aarch64",
+  "evidence_kind": "exploratory_only",
+  "counts_as_qualification": false,
+  "reconciliation_base": "a4ec3e6ccc0ab54acc5acbdc96775097a74cacf8",
+  "lane_b_source": "fe3501b49ce29324e65376530309413ab44d0e89",
+  "source_was_dirty": true,
+  "binaries_sha256": {
+    "n3-harness": "40da8bef3b43af3b223a977a646b58266f635d0cede5a5c9a2f965da157d2a32",
+    "n3-harness-final": "f032562ae1dd9411042881da045ab6cccc96ca0dbd21790f1649ab76c8dc09bb",
+    "n3-node-rahi": "5bab0182d7e4dea96ddee4001b618203c54863d70e0ef92b5252c91e73de291c",
+    "n3-node-rauthy": "28831b60d23e4af6f09287dccf148d580f2453af8b04d606c8c191ff1c747c3d",
+    "s3-restore-probe": "10c0e600c6f9d92c8331d8b1dec667c34497ee353f40f0f0b4f5bcdc2dc26239"
+  },
+  "a10": [
+    {
+      "source_report": ".statecraft/state/evidence/046/a10-exploratory/1791680065347-a10-full-stop-start-split-s1/report.json",
+      "source_sha256": "2ea788eb3c4270c997ea06be43efed0a413d1e05493e77346ec30f04b79c6ee3",
+      "feature_sets": [
+        "rahi",
+        "rahi"
+      ],
+      "layout": "split",
+      "result": "passed",
+      "exit_code": 0,
+      "wall_ms": 39954,
+      "counts_as_qualification": false,
+      "seed": 1,
+      "runs_requested": 1,
+      "log_sync": "immediate",
+      "stop_outcomes": {
+        "confirmed_ok": 12
+      },
+      "stop_duration_ms": {
+        "min": 9652,
+        "max": 9697
+      },
+      "observations": [
+        "initial formation: observed after 14377 ms",
+        "formation: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "12 writes acknowledged",
+        "before stop: 36 reads matched every acknowledged write",
+        "formation after restart: observed after 6122 ms",
+        "formation after restart: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "after restart: 36 reads matched every acknowledged write"
+      ],
+      "failure": null
+    },
+    {
+      "source_report": ".statecraft/state/evidence/046/a10-exploratory/1791680115100-a10-full-stop-start-co-located-s1/report.json",
+      "source_sha256": "e87429290a07daef782e97b48e93ce2cebff4345c35ca5daa9ece4099d166e83",
+      "feature_sets": [
+        "rahi",
+        "rahi"
+      ],
+      "layout": "co-located",
+      "result": "passed",
+      "exit_code": 0,
+      "wall_ms": 39975,
+      "counts_as_qualification": false,
+      "seed": 1,
+      "runs_requested": 1,
+      "log_sync": "immediate",
+      "stop_outcomes": {
+        "confirmed_ok": 12
+      },
+      "stop_duration_ms": {
+        "min": 9780,
+        "max": 9863
+      },
+      "observations": [
+        "initial formation: observed after 14066 ms",
+        "formation: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "12 writes acknowledged",
+        "before stop: 36 reads matched every acknowledged write",
+        "formation after restart: observed after 6154 ms",
+        "formation after restart: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "after restart: 36 reads matched every acknowledged write"
+      ],
+      "failure": null
+    },
+    {
+      "source_report": ".statecraft/state/evidence/046/a10-rauthy/1791680528214-a10-full-stop-start-split-s1/report.json",
+      "source_sha256": "63724e4d64952d45bb70bdcb213c69d43bb1b511413a7e149f4ddf86ad2ae78f",
+      "feature_sets": [
+        "rauthy",
+        "rauthy"
+      ],
+      "layout": "split",
+      "result": "passed",
+      "exit_code": 0,
+      "wall_ms": 48459,
+      "counts_as_qualification": false,
+      "seed": 1,
+      "runs_requested": 1,
+      "log_sync": "immediate",
+      "stop_outcomes": {
+        "confirmed_ok": 12
+      },
+      "stop_duration_ms": {
+        "min": 9694,
+        "max": 9696
+      },
+      "observations": [
+        "initial formation: observed after 22824 ms",
+        "formation: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "12 writes acknowledged",
+        "before stop: 36 reads matched every acknowledged write",
+        "formation after restart: observed after 6118 ms",
+        "formation after restart: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "after restart: 36 reads matched every acknowledged write"
+      ],
+      "failure": null
+    },
+    {
+      "source_report": ".statecraft/state/evidence/046/a10-rauthy/1791680582633-a10-full-stop-start-co-located-s1/report.json",
+      "source_sha256": "5cc764be0ba25554f3caf929e2c0fd28d8e5861d894f82c600a3e8190a9aeb7a",
+      "feature_sets": [
+        "rauthy",
+        "rauthy"
+      ],
+      "layout": "co-located",
+      "result": "passed",
+      "exit_code": 0,
+      "wall_ms": 40022,
+      "counts_as_qualification": false,
+      "seed": 1,
+      "runs_requested": 1,
+      "log_sync": "immediate",
+      "stop_outcomes": {
+        "confirmed_ok": 12
+      },
+      "stop_duration_ms": {
+        "min": 9749,
+        "max": 9786
+      },
+      "observations": [
+        "initial formation: observed after 14135 ms",
+        "formation: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "12 writes acknowledged",
+        "before stop: 36 reads matched every acknowledged write",
+        "formation after restart: observed after 6147 ms",
+        "formation after restart: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "after restart: 36 reads matched every acknowledged write"
+      ],
+      "failure": null
+    },
+    {
+      "source_report": ".statecraft/state/evidence/046/a10-mixed/1791680651898-a10-full-stop-start-split-s1/report.json",
+      "source_sha256": "ea86ae4578d82febfac2c65a3c07bc729162cc0c04fd84973938a48ebb043cdb",
+      "feature_sets": [
+        "rahi",
+        "rauthy"
+      ],
+      "layout": "split",
+      "result": "passed",
+      "exit_code": 0,
+      "wall_ms": 39709,
+      "counts_as_qualification": false,
+      "seed": 1,
+      "runs_requested": 1,
+      "log_sync": "immediate",
+      "stop_outcomes": {
+        "confirmed_ok": 12
+      },
+      "stop_duration_ms": {
+        "min": 9648,
+        "max": 9653
+      },
+      "observations": [
+        "initial formation: observed after 14175 ms",
+        "formation: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "12 writes acknowledged",
+        "before stop: 36 reads matched every acknowledged write",
+        "formation after restart: observed after 6121 ms",
+        "formation after restart: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "after restart: 36 reads matched every acknowledged write"
+      ],
+      "failure": null
+    },
+    {
+      "source_report": ".statecraft/state/evidence/046/a10-negative/1791680445382-a10-full-stop-start-split-s1/report.json",
+      "source_sha256": "30aae4a2333a4e663b5e45d010f21b16e6e62ff76418b361aba8b88da34b7b8c",
+      "feature_sets": [
+        "rahi",
+        "rahi"
+      ],
+      "layout": "split",
+      "result": "failed",
+      "exit_code": 1,
+      "wall_ms": 15615,
+      "counts_as_qualification": false,
+      "seed": 1,
+      "runs_requested": 1,
+      "log_sync": "immediate",
+      "stop_outcomes": {
+        "forced_kill": 6
+      },
+      "stop_duration_ms": {
+        "min": 1096,
+        "max": 1096
+      },
+      "observations": [
+        "initial formation: observed after 14057 ms",
+        "formation: c1/db leader 1 membership T1-N1-7; c1/cache leader 1 membership T1-N1-7; c2/db leader 1 membership T1-N1-7; c2/cache leader 1 membership T1-N1-7",
+        "12 writes acknowledged",
+        "before stop: 36 reads matched every acknowledged write"
+      ],
+      "failure": "full-stop-1: c1-n1 ForcedKill, c1-n2 ForcedKill, c1-n3 ForcedKill, c2-n1 ForcedKill, c2-n2 ForcedKill, c2-n3 ForcedKill"
+    }
+  ],
+  "local_s3_n1": {
+    "kind": "local_s3_compatible_n1",
+    "passed": true,
+    "phases": [
+      {
+        "phase": "prepare",
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "phase": "restored",
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "phase": "repeat",
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "phase": "missing",
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "phase": "preserved",
+        "exit": 0,
+        "expected": 0
+      }
+    ],
+    "binary_sha256": "10c0e600c6f9d92c8331d8b1dec667c34497ee353f40f0f0b4f5bcdc2dc26239",
+    "object_bytes": 20514,
+    "object_sha256": "b085ef0aa3cf330d6d65b9b9a94e4c639ffee1d1a691cdc833a799ff9c44810d",
+    "wall_seconds": 9.145339917158708,
+    "source_report": ".statecraft/state/evidence/046/s3-local-2/report.json",
+    "source_sha256": "b21f026546620f8068daa804d23f80fd16a3f6a58d3cab28877e82f3ce017f0f"
+  },
+  "limits": [
+    "One exploratory run per listed layout and feature set, not 20 consecutive acceptance runs.",
+    "No A-1 through A-9, A-11 or A-12 qualification.",
+    "No Linux, Kubernetes, TLS, real S3 provider, host-crash or power-loss acceptance.",
+    "Pending proposal owner decisions are not adopted by these probes.",
+    "No merge, publication, consumer pin change or N=3 support claim."
+  ]
+}

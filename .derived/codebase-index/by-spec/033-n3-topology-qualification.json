@@ -49,6 +49,10 @@
         "source": "spec-edge"
       },
       {
+        "path": "qualification/n3/",
+        "source": "spec-edge"
+      },
+      {
         "path": "standards/spec/findings-register.md",
         "source": "spec-edge"
       },
@@ -67,7 +71,11 @@
     ],
     "resolvedUnits": [
       {
-        "locations": [],
+        "locations": [
+          {
+            "file": "qualification/n3/"
+          }
+        ],
         "ownership": true,
         "sourceField": "establishes",
         "unit": {
@@ -273,27 +281,14 @@
       {
         "locations": [
           {
-            "file": "hiqlite/src/client/mgmt.rs"
+            "file": "hiqlite/src/error.rs"
           }
         ],
         "ownership": false,
         "sourceField": "references",
         "unit": {
           "kind": "file",
-          "path": "hiqlite/src/client/mgmt.rs"
-        }
-      },
-      {
-        "locations": [
-          {
-            "file": "hiqlite/src/init.rs"
-          }
-        ],
-        "ownership": false,
-        "sourceField": "references",
-        "unit": {
-          "kind": "file",
-          "path": "hiqlite/src/init.rs"
+          "path": "hiqlite/src/error.rs"
         }
       },
       {
@@ -307,6 +302,19 @@
         "unit": {
           "kind": "file",
           "path": "hiqlite/src/membership_gate.rs"
+        }
+      },
+      {
+        "locations": [
+          {
+            "file": "hiqlite/src/store/mod.rs"
+          }
+        ],
+        "ownership": false,
+        "sourceField": "references",
+        "unit": {
+          "kind": "file",
+          "path": "hiqlite/src/store/mod.rs"
         }
       },
       {
@@ -327,5 +335,5 @@
     "specStatus": "draft"
   },
   "schemaVersion": "1.1.0",
-  "shardHash": "1efaee88d04c476a1b70ea9c6fb7f70723516498a4faae30cd94e38d051f0538"
+  "shardHash": "9ad0fa217cc3dc7f45429f31072447247eca543fd685889ab5bc85dff12b4667"
 }
