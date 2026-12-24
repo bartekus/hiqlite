@@ -39,10 +39,15 @@ const DEFAULT_BACKUP_CRON: &str = "0 30 2 * * * *";
 ///
 /// Day-of-week numbers follow standard cron: `0` and `7` are Sunday, `1` is Monday. Names
 /// (`Mon`, `Sun`, `Mon-Fri`) are the same in every cron dialect.
+///
+/// When both day fields are restricted, a day must match both: `0 0 3 1-7 * Sun` is the first
+/// Sunday of a month. A step may start at a single value, so `0/15` is every 15 from 0 on.
 fn parse_cron(expr: &str) -> Result<croner::Cron, croner::errors::CronError> {
     croner::parser::CronParser::builder()
         .seconds(croner::parser::Seconds::Optional)
         .year(croner::parser::Year::Optional)
+        .dom_and_dow(true)
+        .sloppy_ranges(true)
         .build()
         .parse(expr)
 }
@@ -1335,6 +1340,39 @@ mod tests {
         assert_eq!(
             next_run("0 30 2 * * 7 *", now),
             "2026-12-20T02:30:00+00:00[UTC]"
+        );
+    }
+
+    #[test]
+    fn backup_cron_accepts_steps_from_a_start_value() {
+        let now = "2026-12-17T10:00:00+00:00[UTC]";
+        assert_eq!(
+            next_run("0 0/15 * * * * *", now),
+            "2026-12-17T10:15:00+00:00[UTC]"
+        );
+        assert_eq!(
+            next_run("0 5/20 * * * * *", now),
+            "2026-12-17T10:05:00+00:00[UTC]"
+        );
+        // days 1, 11, 21 and 31
+        assert_eq!(
+            next_run("0 0 3 1/10 * * *", now),
+            "2026-12-21T03:00:00+00:00[UTC]"
+        );
+    }
+
+    #[test]
+    fn backup_cron_needs_both_day_fields_to_match() {
+        // Thursday 2026-12-17: the first Sunday of a month is next on 2027-01-03. Matching either
+        // field would run on Sunday the 20th already.
+        assert_eq!(
+            next_run("0 0 3 1-7 * Sun *", "2026-12-17T10:00:00+00:00[UTC]"),
+            "2027-01-03T03:00:00+00:00[UTC]"
+        );
+        // and not on Monday the 4th, which is inside 1-7
+        assert_eq!(
+            next_run("0 0 3 1-7 * Sun *", "2027-01-03T10:00:00+00:00[UTC]"),
+            "2027-02-07T03:00:00+00:00[UTC]"
         );
     }
 

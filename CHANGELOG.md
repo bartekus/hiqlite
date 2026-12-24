@@ -20,12 +20,19 @@ store an instant with an offset as `jiff::Timestamp`. The serde round trip throu
 works for the datetime columns now that jiff ships serde support.
 
 The backup schedule moved from the `cron` crate to `croner`, which runs on jiff, so chrono is gone
-from hiqlite completely. Every expression that parsed before still parses, with one change in
-meaning: numeric day-of-week values follow standard cron now. The `cron` crate counted `1` as
-Sunday through `7` as Saturday; now `0` and `7` are Sunday and `1` is Monday. A `backup_cron` /
-`HQL_BACKUP_CRON` with a numeric day of week runs one day later than before - use the names (`Sun`,
-`Mon-Fri`) to keep a schedule unambiguous. Seconds and year are optional now, so a plain 5-field
-cron expression is accepted as well.
+from hiqlite completely. A `backup_cron` / `HQL_BACKUP_CRON` keeps its meaning, with three
+exceptions:
+
+- Numeric day-of-week values follow standard cron now. The `cron` crate counted `1` as Sunday
+  through `7` as Saturday; now `0` and `7` are Sunday and `1` is Monday. A schedule with a numeric
+  day of week runs one day later than before - use the names (`Sun`, `Mon-Fri`) to keep it
+  unambiguous.
+- Only the short names are accepted. `Monday` or `January` is refused at startup, use `Mon` and
+  `Jan`.
+- A fixed time inside a daylight saving switch runs exactly once. Before, it was skipped in spring
+  and ran twice in autumn. This affects the default of 02:30 in time zones that switch at that hour.
+
+Seconds and year are optional now, so a plain 5-field cron expression is accepted as well.
 
 #### `sql!()`, `sql_map!()` and `sql_batch!()` take any expression
 
